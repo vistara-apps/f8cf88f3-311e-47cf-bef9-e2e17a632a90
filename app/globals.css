@@ -358,10 +358,10 @@
 
 @layer base {
   * {
-    @apply border-border;
+    @apply border-gray-200;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-bg text-text-primary;
   }
 }
 
@@ -370,22 +370,23 @@
   .btn-primary {
     @apply bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-md transition-all duration-200;
   }
-  
+
   .btn-secondary {
     @apply bg-secondary hover:bg-secondary/90 text-secondary-foreground px-6 py-3 rounded-md transition-all duration-200;
   }
-  
+
   .btn-accent {
     @apply bg-accent hover:bg-accent/90 text-accent-foreground px-6 py-3 rounded-md transition-all duration-200;
   }
-  
+
   /* Card styles */
   .card {
-    @apply bg-card text-card-foreground rounded-lg border shadow-sm;
+    @apply bg-surface text-text-primary rounded-lg border shadow-card;
   }
-  
+
   /* Input styles */
   .input {
-    @apply flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+    @apply flex h-10 w-full rounded-md border border-gray-300 bg-surface px-3 py-2 text-sm placeholder:text-text-secondary focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-colors;
   }
 }
+
