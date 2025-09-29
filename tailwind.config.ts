@@ -10,101 +10,89 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
-        card: {
-          DEFAULT: "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
-        },
-        popover: {
-          DEFAULT: "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
+        // GlowUp AI Design System Colors
         primary: {
-          DEFAULT: "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
-          50: "hsl(var(--primary-50))",
-          100: "hsl(var(--primary-100))",
-          200: "hsl(var(--primary-200))",
-          300: "hsl(var(--primary-300))",
-          400: "hsl(var(--primary-400))",
-          500: "hsl(var(--primary-500))",
-          600: "hsl(var(--primary-600))",
-          700: "hsl(var(--primary-700))",
-          800: "hsl(var(--primary-800))",
-          900: "hsl(var(--primary-900))",
-          950: "hsl(var(--primary-950))",
-        },
-        secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
-          50: "hsl(var(--secondary-50))",
-          100: "hsl(var(--secondary-100))",
-          200: "hsl(var(--secondary-200))",
-          300: "hsl(var(--secondary-300))",
-          400: "hsl(var(--secondary-400))",
-          500: "hsl(var(--secondary-500))",
-          600: "hsl(var(--secondary-600))",
-          700: "hsl(var(--secondary-700))",
-          800: "hsl(var(--secondary-800))",
-          900: "hsl(var(--secondary-900))",
-          950: "hsl(var(--secondary-950))",
+          DEFAULT: "hsl(315, 71%, 50%)", // Magenta
+          50: "hsl(315, 71%, 95%)",
+          100: "hsl(315, 71%, 90%)",
+          200: "hsl(315, 71%, 80%)",
+          300: "hsl(315, 71%, 70%)",
+          400: "hsl(315, 71%, 60%)",
+          500: "hsl(315, 71%, 50%)",
+          600: "hsl(315, 71%, 40%)",
+          700: "hsl(315, 71%, 30%)",
+          800: "hsl(315, 71%, 20%)",
+          900: "hsl(315, 71%, 10%)",
         },
         accent: {
-          DEFAULT: "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-          50: "hsl(var(--accent-50))",
-          100: "hsl(var(--accent-100))",
-          200: "hsl(var(--accent-200))",
-          300: "hsl(var(--accent-300))",
-          400: "hsl(var(--accent-400))",
-          500: "hsl(var(--accent-500))",
-          600: "hsl(var(--accent-600))",
-          700: "hsl(var(--accent-700))",
-          800: "hsl(var(--accent-800))",
-          900: "hsl(var(--accent-900))",
-          950: "hsl(var(--accent-950))",
+          DEFAULT: "hsl(140, 60%, 50%)", // Green
+          50: "hsl(140, 60%, 95%)",
+          100: "hsl(140, 60%, 90%)",
+          200: "hsl(140, 60%, 80%)",
+          300: "hsl(140, 60%, 70%)",
+          400: "hsl(140, 60%, 60%)",
+          500: "hsl(140, 60%, 50%)",
+          600: "hsl(140, 60%, 40%)",
+          700: "hsl(140, 60%, 30%)",
+          800: "hsl(140, 60%, 20%)",
+          900: "hsl(140, 60%, 10%)",
         },
-        muted: {
-          DEFAULT: "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        destructive: {
-          DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
-        },
-        border: "hsl(var(--border))",
-        input: "hsl(var(--input))",
-        ring: "hsl(var(--ring))",
-        chart: {
-          1: "hsl(var(--chart-1))",
-          2: "hsl(var(--chart-2))",
-          3: "hsl(var(--chart-3))",
-          4: "hsl(var(--chart-4))",
-          5: "hsl(var(--chart-5))",
-        },
+        bg: "hsl(0, 0%, 96%)", // Light gray background
+        surface: "hsl(0, 0%, 100%)", // White surface
+        "text-primary": "hsl(0, 0%, 15%)", // Dark gray text
+        "text-secondary": "hsl(0, 0%, 45%)", // Medium gray text
+      },
+      fontSize: {
+        // Typography scale
+        display: ["3rem", { lineHeight: "1", letterSpacing: "-0.025em", fontWeight: "700" }],
+        heading: ["2rem", { lineHeight: "1.2", letterSpacing: "-0.025em", fontWeight: "600" }],
+        subheading: ["1.5rem", { lineHeight: "1.3", letterSpacing: "-0.025em", fontWeight: "500" }],
+        body: ["1rem", { lineHeight: "1.6" }],
+        caption: ["0.875rem", { lineHeight: "1.4" }],
+      },
+      spacing: {
+        // Spacing scale
+        xs: "0.25rem", // 4px
+        sm: "0.5rem",  // 8px
+        md: "0.75rem", // 12px
+        lg: "1.25rem", // 20px
+        xl: "2rem",   // 32px
       },
       borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        // Border radius scale
+        sm: "6px",
+        md: "10px",
+        lg: "16px",
+        xl: "24px",
       },
-      keyframes: {
-        "accordion-down": {
-          from: { height: "0" },
-          to: { height: "var(--radix-accordion-content-height)" },
-        },
-        "accordion-up": {
-          from: { height: "var(--radix-accordion-content-height)" },
-          to: { height: "0" },
-        },
+      boxShadow: {
+        // Shadow system
+        card: "0 2px 8px hsla(0, 0%, 0%, 0.1)",
       },
       animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
+        // Motion system
+        "fade-in": "fadeIn 0.25s ease-in-out",
+        "slide-up": "slideUp 0.25s ease-out",
+        "scale-in": "scaleIn 0.15s ease-out",
+      },
+      keyframes: {
+        fadeIn: {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        slideUp: {
+          "0%": { transform: "translateY(10px)", opacity: "0" },
+          "100%": { transform: "translateY(0)", opacity: "1" },
+        },
+        scaleIn: {
+          "0%": { transform: "scale(0.95)", opacity: "0" },
+          "100%": { transform: "scale(1)", opacity: "1" },
+        },
       },
     },
   },
   plugins: [],
 };
+
 export default config;
+
